@@ -128,8 +128,9 @@ vec2 cloud_ray_march(vec3 direction, vec3 sun_direction){
     			vec3 shadow_offset = sun_direction * height * shadow_progress;
     			point_light += cloud_density(sample_point + shadow_offset, progress);
     		}
-    		light += point_light;
+    		light += point_light * min(point_density * 10.0, 1.0);
     	}
+
 	}
 	return vec2(clamp(density, 0.0, 1.0), light / float(shadow_sample * clouds_samples));
 }

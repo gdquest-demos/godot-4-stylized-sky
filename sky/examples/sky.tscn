@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://cg3m5qnyxjev4"]
+[gd_scene format=3 uid="uid://cg3m5qnyxjev4"]
 
 [ext_resource type="Material" uid="uid://m80rmki4fbox" path="res://sky/examples/night_sky.tres" id="1_octoo"]
 
@@ -12,14 +12,13 @@ ambient_light_source = 2
 ambient_light_color = Color(0.45098, 0.333333, 0.309804, 1)
 ambient_light_energy = 0.5
 tonemap_mode = 2
-glow_enabled = true
 glow_bloom = 0.2
 
-[node name="Sky" type="Node3D"]
+[node name="Sky" type="Node3D" unique_id=1196267172]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=445872473]
 environment = SubResource("Environment_1eoep")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1244006600]
 transform = Transform3D(0.984196, 0.113116, -0.136249, 0, 0.7694, 0.638767, 0.177085, -0.628672, 0.75724, 0, 0, 0)
 shadow_enabled = true

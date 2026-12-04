@@ -7,11 +7,11 @@ uniform sampler2D cloud_shape_sampler : filter_linear_mipmap_anisotropic, repeat
 uniform sampler2D cloud_noise_sampler : filter_linear_mipmap_anisotropic, repeat_enable;
 uniform sampler2D cloud_curves;
 
-uniform int clouds_samples : hint_range(8, 32, 8) = 16;
-uniform int shadow_sample : hint_range(1, 4, 1) = 4;
+uniform int clouds_samples : hint_range(4, 64, 2) = 16;
+uniform int shadow_sample : hint_range(1, 8, 1) = 4;
 
-uniform float clouds_density : hint_range(0.0, 1.0, 0.1) = 0.5;
-uniform float clouds_scale : hint_range(0.5, 1.5, 0.1) = 1.0;
+uniform float clouds_density : hint_range(0.0, 1.0, 0.01) = 0.5;
+uniform float clouds_scale : hint_range(0.5, 1.5, 0.01) = 1.0;
 uniform float clouds_smoothness : hint_range(0.01, 0.1, 0.01) = 0.035;
 uniform vec3 clouds_light_color : source_color;
 uniform float clouds_shadow_intensity : hint_range(0.1, 10.0, 0.1) = 1.0;
@@ -19,7 +19,7 @@ uniform float clouds_shadow_intensity : hint_range(0.1, 10.0, 0.1) = 1.0;
 group_uniforms high_clouds;
 
 uniform sampler2D high_clouds_sampler;
-uniform float high_clouds_density : hint_range(0.0, 1.0, 0.05) = 0.0;
+uniform float high_clouds_density : hint_range(0.0, 1.0, 0.01) = 0.0;
 
 group_uniforms sky;
 
